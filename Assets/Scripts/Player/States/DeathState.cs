@@ -8,7 +8,7 @@ public class DeathState : PlayerState
     public override void Enter ()
     {
         GameManagerScr GM = GameObject.Find("GameManagerObject").GetComponent<GameManagerScr>();
-        GM.deathPanel.SetActive(true);
+        GM.Invoke("PlayerDeath", 3);
         player.playerAnimator.Play("King Death");
     }
 }

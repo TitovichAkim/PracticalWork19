@@ -3,6 +3,8 @@ using UnityEngine.InputSystem;
 
 public class PlayerInput : MonoBehaviour
 {
+    public UnityEngine.InputSystem.PlayerInput manager;
+
     public bool canMove;
     public bool canJump;
     public bool canAttack;
@@ -19,7 +21,10 @@ public class PlayerInput : MonoBehaviour
     {
         get; set;
     }
-
+    private void Awake ()
+    {
+        manager = GetComponent<UnityEngine.InputSystem.PlayerInput>();
+    }
     public void OnMove (InputValue value)
     {
         if (canMove)
@@ -37,5 +42,4 @@ public class PlayerInput : MonoBehaviour
         if (canAttack)
             Beats = value.isPressed;
     }
-
 }

@@ -78,9 +78,4 @@ public class Player : MonoBehaviour, IDamagable
     public void GetDamage () => ChangeState(playerStates["King Get Damage"]);
     public void EndGetDamage ()  => ChangeState(playerStates["King Idle"]);
     public void EndAttack () => isBeats = false;
-
-    public void ReloadScene ()
-    {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-    }
 }

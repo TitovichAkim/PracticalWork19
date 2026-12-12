@@ -373,6 +373,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98ff0669cd48927468019a1330d38e78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInput
+  manager: {fileID: 3209526356024219377}
+  canMove: 0
+  canJump: 0
+  canAttack: 0
 --- !u!114 &2160793310603134721
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -21,5 +21,21 @@ public class Health : MonoBehaviour
         {
             isAlive = false;
         }
+        GetDamageAction?.Invoke();
+
+    }
+
+    public void GetHealth (float health)
+    {
+        currentHealth += health;
+        if(currentHealth > maxHealth)
+            currentHealth = maxHealth;
+    }
+
+    public void EstablishInitialHealth (float value)
+    {
+        currentHealth = value;
+        if(currentHealth > maxHealth)
+            currentHealth = maxHealth;
     }
 }

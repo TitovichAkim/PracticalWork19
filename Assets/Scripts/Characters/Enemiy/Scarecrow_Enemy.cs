@@ -35,21 +35,4 @@ public class Scarecrow_Enemy : Enemy
             throwPower);
         shell.GetComponent<Bullet>().attackPower = attackPower;
     }
-    public override void Death ()
-    {
-        Destroy(gameObject);
-    }
-    private void OnCollisionEnter2D (Collision2D collision)
-    {
-        IDamagable damageable = collision.gameObject.GetComponent<IDamagable>();
-        if(damageable != null)
-        {
-            damageable.health.GetDamage(attackPower);
-            Rigidbody2D rb = collision.gameObject.GetComponent<Rigidbody2D>();
-            Debug.Log((collision.transform.position - transform.position) * _throwPower);
-            rb.linearVelocity = new Vector2(
-                ((collision.transform.position - transform.position) * pushForce).x ,
-                (collision.rigidbody.linearVelocity.y + 1f) * pushForce / 2);
-        }
-    }
 }

@@ -74,8 +74,8 @@ GameObject:
   - component: {fileID: 5182725059379478270}
   - component: {fileID: 8495519222106674648}
   - component: {fileID: 721331589945250610}
-  - component: {fileID: 1980306830278583603}
   - component: {fileID: 8281907988139057091}
+  - component: {fileID: 1980306830278583603}
   m_Layer: 0
   m_Name: Scarecrow
   m_TagString: Untagged
@@ -224,25 +224,6 @@ CapsuleCollider2D:
   m_Offset: {x: 0.01791646, y: 0}
   m_Size: {x: 0.8085312, y: 2.8124998}
   m_Direction: 0
---- !u!114 &1980306830278583603
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7493651479081798009}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3f8600f2f301cbf45a5db24953d5c720, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Scarecrow_Enemy
-  attackPower: 10
-  pushForce: 5
-  PumpkinShellPref: {fileID: 8436733762171938162, guid: 9cd03d81eb1cf954baea254c1769eac4, type: 3}
-  attackPoint_1: {fileID: 7990693559132405484}
-  attackPoint_2: {fileID: 2793379214815737970}
-  _throwPower: 3
-  _recahrgeTimer: 2
 --- !u!114 &8281907988139057091
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -258,3 +239,23 @@ MonoBehaviour:
   isAlive: 0
   maxHealth: 20
   currentHealth: 0
+--- !u!114 &1980306830278583603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7493651479081798009}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f8600f2f301cbf45a5db24953d5c720, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Scarecrow_Enemy
+  attackPower: 20
+  pushForce: 5
+  rewardForKilling: 25
+  PumpkinShellPref: {fileID: 8436733762171938162, guid: 9cd03d81eb1cf954baea254c1769eac4, type: 3}
+  attackPoint_1: {fileID: 7990693559132405484}
+  attackPoint_2: {fileID: 2793379214815737970}
+  _throwPower: 3
+  _recahrgeTimer: 2
